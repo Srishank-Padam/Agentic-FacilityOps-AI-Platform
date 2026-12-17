@@ -812,7 +812,7 @@ def generate_facility_intelligence_pdf(
         conn = get_connection()
         cursor = conn.cursor()
         try:
-            rep_id = f"RPT-{datetime.now().strftime('%Y%m%d-%H%M%S')}"
+            rep_id = f"RPT-{datetime.now().strftime('%Y%m%d-%H%M%S-%f')}"
             cursor.execute("""
             INSERT INTO executive_reports (
                 report_id, report_type, building_filter, domain_filter,

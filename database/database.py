@@ -17,7 +17,7 @@ DB_PATH = Path(os.environ.get("FACILITYOPS_DB_PATH", str(DB_DIR / "facilityops_m
 def get_connection():
     """Get a connection to the SQLite database with Row factory."""
     DB_PATH.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(str(DB_PATH), check_same_thread=False)
+    conn = sqlite3.connect(str(DB_PATH), check_same_thread=False, timeout=30.0)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON;")
     return conn

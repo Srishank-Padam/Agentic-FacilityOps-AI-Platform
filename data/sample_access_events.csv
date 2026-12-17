@@ -1,0 +1,389 @@
+event_id,timestamp,building,floor,zone,credential_ref,access_point,direction,access_result,door_state,event_source,is_simulated
+EVT-1191,2026-11-22 18:01:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1023,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1354,2026-11-22 18:13:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1003,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1018,2026-11-22 18:56:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1007,Tower B Tier-3 Server Room Door,Exit,Granted,Normal,Access Control System,1
+EVT-1199,2026-11-22 19:09:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1004,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1349,2026-11-22 19:37:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,CONT-8005,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1185,2026-11-22 19:49:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1030,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1358,2026-11-22 22:58:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1018,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1170,2026-11-22 23:56:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1014,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1143,2026-11-23 00:16:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),CONT-8009,Tower A Floor 2 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1275,2026-11-23 00:22:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1007,Tower A Floor 2 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1025,2026-11-23 02:14:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1027,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1369,2026-11-23 02:37:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,VIS-9003,Tower A Main Turnstile Bank 2,Exit,Granted,Normal,Access Control System,1
+EVT-1367,2026-11-23 02:41:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1021,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1135,2026-11-23 02:51:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1037,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1313,2026-11-23 03:08:50,Infosys Tower C,Ground Floor,Central Cafeteria,VIS-9005,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1067,2026-11-23 03:58:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1033,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1035,2026-11-23 04:55:50,Infosys Tower C,Ground Floor,Central Cafeteria,VIS-9002,Tower C Cafeteria South Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1038,2026-11-23 05:30:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1002,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1298,2026-11-23 05:58:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1009,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1105,2026-11-23 06:00:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),VIS-9005,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1149,2026-11-23 06:42:50,Infosys Tower C,Ground Floor,Central Cafeteria,SEC-002,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1011,2026-11-23 06:47:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1014,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1247,2026-11-23 07:16:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1030,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1243,2026-11-23 07:34:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1007,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1097,2026-11-23 08:03:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1012,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1207,2026-11-23 09:42:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1004,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1362,2026-11-23 09:48:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1020,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1337,2026-11-23 09:51:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9001,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1380,2026-11-23 10:00:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1020,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1335,2026-11-23 10:16:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1029,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1330,2026-11-23 10:20:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),CONT-8008,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1066,2026-11-23 11:32:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1029,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1174,2026-11-23 11:34:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1017,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1100,2026-11-23 11:38:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1029,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1065,2026-11-23 11:41:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1006,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1328,2026-11-23 12:10:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1032,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1078,2026-11-23 13:00:50,Infosys Tower A,Basement,Basement Parking Level P1,VIS-9006,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1053,2026-11-23 13:06:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1024,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1204,2026-11-23 13:54:50,Infosys Tower B,Floor 1,Conference Hall Alpha,CONT-8003,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1226,2026-11-23 13:57:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1025,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1266,2026-11-23 14:32:50,Infosys Tower C,Floor 2,Executive Meeting Suite,CONT-8004,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1151,2026-11-23 14:44:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1014,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1321,2026-11-23 14:57:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1027,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1168,2026-11-23 15:08:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1015,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1037,2026-11-23 15:23:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1002,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1251,2026-11-23 15:36:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1009,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1310,2026-11-23 15:44:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1024,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1122,2026-11-23 15:56:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1036,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1110,2026-11-23 16:37:50,Infosys Tower C,Floor 2,Executive Meeting Suite,VIS-9007,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1302,2026-11-23 16:52:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1011,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1342,2026-11-23 17:01:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1032,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1366,2026-11-23 17:06:50,Infosys Tower C,Ground Floor,Central Cafeteria,VIS-9002,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1246,2026-11-23 17:21:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1023,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1276,2026-11-23 19:13:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1023,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1356,2026-11-23 19:52:50,Infosys Tower C,Floor 2,Executive Meeting Suite,SEC-003,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1309,2026-11-23 20:23:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1034,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1224,2026-11-23 20:57:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1038,Tower C Cafeteria South Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1054,2026-11-23 21:20:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1036,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1086,2026-11-23 21:36:50,Infosys Tower C,Ground Floor,Central Cafeteria,VIS-9006,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1083,2026-11-23 22:05:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1017,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1311,2026-11-23 22:16:50,Infosys Tower C,Floor 2,Executive Meeting Suite,CONT-8004,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1181,2026-11-23 22:45:50,Infosys Tower A,Basement,Basement Parking Level P1,VIS-9003,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1069,2026-11-24 00:08:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1031,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1292,2026-11-24 00:20:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1037,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1339,2026-11-24 01:07:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1009,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1161,2026-11-24 01:19:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1027,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1195,2026-11-24 01:40:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1011,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1379,2026-11-24 01:57:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9007,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1347,2026-11-24 02:21:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1013,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1289,2026-11-24 03:45:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1018,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1343,2026-11-24 03:55:50,Infosys Tower A,Basement,Basement Parking Level P1,CONT-8002,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1189,2026-11-24 04:00:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1014,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1252,2026-11-24 04:03:50,Infosys Tower C,Ground Floor,Central Cafeteria,VIS-9006,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1256,2026-11-24 04:26:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1031,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1232,2026-11-24 04:31:50,Infosys Tower C,Floor 2,Executive Meeting Suite,SEC-001,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1213,2026-11-24 05:08:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1011,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1091,2026-11-24 05:33:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1005,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1202,2026-11-24 06:24:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8008,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1206,2026-11-24 06:36:50,Infosys Tower A,Basement,Basement Parking Level P1,VIS-9005,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1075,2026-11-24 09:20:50,Infosys Tower B,Floor 1,Conference Hall Alpha,CONT-8007,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1315,2026-11-24 09:55:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1014,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1277,2026-11-24 10:11:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1035,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1098,2026-11-24 10:19:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1033,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1022,2026-11-24 10:46:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1037,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1092,2026-11-24 11:11:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1039,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1055,2026-11-24 12:29:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1035,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1183,2026-11-24 13:02:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1037,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1010,2026-11-24 13:24:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1020,Tower A Main Turnstile Bank 2,Exit,Granted,Normal,Access Control System,1
+EVT-1279,2026-11-24 14:19:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),CONT-8006,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1249,2026-11-24 14:31:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8007,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1019,2026-11-24 14:47:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1011,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1222,2026-11-24 15:00:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),VIS-9001,Tower B Tier-3 Server Room Door,Exit,Granted,Normal,Access Control System,1
+EVT-1271,2026-11-24 15:00:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1023,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1228,2026-11-24 15:05:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),SEC-002,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1070,2026-11-24 15:25:50,Infosys Tower B,Floor 1,Conference Hall Alpha,SEC-002,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1179,2026-11-24 15:31:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1034,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1137,2026-11-24 16:11:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1013,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1112,2026-11-24 16:14:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1019,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1193,2026-11-24 17:04:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1011,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1096,2026-11-24 17:11:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1002,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1094,2026-11-24 17:21:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1031,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1139,2026-11-24 17:43:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,VIS-9007,Tower A Main Turnstile Bank 2,Exit,Denied,Normal,Access Control System,1
+EVT-1221,2026-11-24 17:44:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,VIS-9002,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1167,2026-11-24 17:50:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1017,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1046,2026-11-24 18:23:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,SEC-004,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1056,2026-11-24 19:13:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1002,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1106,2026-11-24 19:19:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-001,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1068,2026-11-24 19:27:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1033,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1280,2026-11-24 19:35:50,Infosys Tower C,Ground Floor,Central Cafeteria,VIS-9003,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1007,2026-11-24 19:57:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8005,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1071,2026-11-24 20:01:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8003,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1258,2026-11-24 20:20:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9006,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1080,2026-11-24 21:56:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),CONT-8005,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1329,2026-11-24 22:27:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1011,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1371,2026-11-24 22:27:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1039,Tower A Main Turnstile Bank 2,Exit,Granted,Normal,Access Control System,1
+EVT-1155,2026-11-24 22:49:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1017,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1250,2026-11-24 22:58:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1014,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1210,2026-11-24 23:40:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1005,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1088,2026-11-25 01:35:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1039,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1172,2026-11-25 01:37:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1038,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1131,2026-11-25 02:08:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,VIS-9001,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1357,2026-11-25 02:59:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1008,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1229,2026-11-25 03:04:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1020,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1108,2026-11-25 03:12:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1013,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1060,2026-11-25 03:18:50,Infosys Tower A,Basement,Basement Parking Level P1,CONT-8007,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1238,2026-11-25 03:34:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1008,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1194,2026-11-25 04:02:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1005,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1182,2026-11-25 04:29:50,Infosys Tower B,Floor 1,Conference Hall Alpha,VIS-9003,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1216,2026-11-25 04:43:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1036,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1268,2026-11-25 05:01:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1034,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1008,2026-11-25 05:08:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1007,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1278,2026-11-25 05:13:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1017,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1378,2026-11-25 05:20:50,Infosys Tower B,Floor 1,Conference Hall Alpha,CONT-8005,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1368,2026-11-25 05:43:50,Infosys Tower A,Floor 1,Office Area A (Workstations),CONT-8009,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1031,2026-11-25 06:19:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1030,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1128,2026-11-25 06:19:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1032,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1114,2026-11-25 06:28:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1016,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1203,2026-11-25 07:19:50,Infosys Tower B,Floor 1,Conference Hall Alpha,SEC-003,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1211,2026-11-25 08:28:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1027,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1288,2026-11-25 08:32:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8006,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1036,2026-11-25 08:35:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-001,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1341,2026-11-25 09:00:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1008,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1219,2026-11-25 09:09:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1023,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1180,2026-11-25 09:24:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1033,Tower B Tier-3 Server Room Door,Entry,Denied,Normal,Access Control System,1
+EVT-1158,2026-11-25 09:30:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8009,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1217,2026-11-25 10:28:50,Infosys Tower B,Floor 1,Conference Hall Alpha,CONT-8003,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1352,2026-11-25 11:03:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1028,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1273,2026-11-25 12:25:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),CONT-8006,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1142,2026-11-25 12:32:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8002,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1269,2026-11-25 14:02:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1017,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1355,2026-11-25 14:21:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1018,Tower C Cafeteria South Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1260,2026-11-25 14:36:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1011,Tower A Floor 2 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1262,2026-11-25 15:02:50,Infosys Tower B,Floor 1,Conference Hall Alpha,VIS-9002,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1157,2026-11-25 15:16:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1006,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1129,2026-11-25 15:27:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1021,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1331,2026-11-25 15:31:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1019,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1223,2026-11-25 16:04:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8002,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1190,2026-11-25 16:26:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1013,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1244,2026-11-25 16:34:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1019,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1154,2026-11-25 16:53:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1024,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1124,2026-11-25 17:00:50,Infosys Tower C,Floor 2,Executive Meeting Suite,SEC-002,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1044,2026-11-25 17:14:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1016,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1312,2026-11-25 17:18:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1038,Tower C Cafeteria South Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1014,2026-11-25 17:29:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1014,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1287,2026-11-25 18:33:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1039,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1338,2026-11-25 20:25:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1020,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1318,2026-11-25 21:35:50,Infosys Tower B,Floor 1,Conference Hall Alpha,CONT-8006,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1147,2026-11-25 21:36:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8001,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1242,2026-11-25 21:39:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1037,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1208,2026-11-25 22:44:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1010,Tower C Cafeteria South Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1359,2026-11-25 23:16:50,Infosys Tower B,Floor 1,Conference Hall Alpha,CONT-8002,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1370,2026-11-25 23:20:50,Infosys Tower A,Basement,Basement Parking Level P1,CONT-8008,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1364,2026-11-26 00:15:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1036,Tower B Tier-3 Server Room Door,Exit,Granted,Normal,Access Control System,1
+EVT-1059,2026-11-26 00:47:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8009,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1079,2026-11-26 01:29:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1015,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1145,2026-11-26 02:01:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1019,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1017,2026-11-26 02:51:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),CONT-8006,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1081,2026-11-26 03:01:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1032,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1274,2026-11-26 03:05:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1017,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1062,2026-11-26 03:25:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1028,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1133,2026-11-26 06:15:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1012,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1107,2026-11-26 06:56:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1032,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1340,2026-11-26 07:01:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),VIS-9001,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1171,2026-11-26 07:14:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,CONT-8007,Tower B Main Turnstile Bank 1,Entry,Denied,Normal,Access Control System,1
+EVT-1115,2026-11-26 07:53:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1039,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1084,2026-11-26 08:09:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1026,Tower B Main Turnstile Bank 1,Entry,Denied,Normal,Access Control System,1
+EVT-1241,2026-11-26 08:39:50,Infosys Tower B,Floor 1,Conference Hall Alpha,CONT-8007,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1166,2026-11-26 09:12:50,Infosys Tower A,Basement,Basement Parking Level P1,CONT-8008,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1040,2026-11-26 09:21:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),CONT-8005,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1192,2026-11-26 09:59:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1020,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1306,2026-11-26 10:07:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1018,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1272,2026-11-26 10:31:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1018,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1319,2026-11-26 11:04:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1028,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1051,2026-11-26 12:15:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1005,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1295,2026-11-26 12:21:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),SEC-003,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1254,2026-11-26 13:07:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1038,Tower B Tier-3 Server Room Door,Exit,Granted,Normal,Access Control System,1
+EVT-1049,2026-11-26 14:06:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1035,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1373,2026-11-26 14:15:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9004,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1186,2026-11-26 14:32:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1015,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1163,2026-11-26 14:57:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),CONT-8003,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1032,2026-11-26 15:04:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1033,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1138,2026-11-26 17:05:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1005,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1375,2026-11-26 17:16:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1012,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1101,2026-11-26 17:18:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-003,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1099,2026-11-26 17:24:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1003,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1220,2026-11-26 17:24:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1026,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1002,2026-11-26 17:26:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1019,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1205,2026-11-26 18:20:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-004,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1345,2026-11-26 18:23:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1022,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1235,2026-11-26 18:29:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1004,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1020,2026-11-26 20:04:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1039,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1376,2026-11-26 20:07:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1012,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1109,2026-11-26 20:29:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-001,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1077,2026-11-26 20:31:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1022,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1259,2026-11-26 20:53:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1001,Tower C Cafeteria South Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1197,2026-11-26 21:03:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1008,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1227,2026-11-26 21:27:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-001,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1248,2026-11-26 21:38:50,Infosys Tower A,Floor 1,Office Area A (Workstations),VIS-9006,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1146,2026-11-26 21:49:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-003,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1218,2026-11-26 22:16:50,Infosys Tower A,Basement,Basement Parking Level P1,SEC-003,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1160,2026-11-26 22:23:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1004,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1350,2026-11-26 23:14:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1006,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1377,2026-11-26 23:31:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9005,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1257,2026-11-27 00:08:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1007,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1214,2026-11-27 00:38:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8007,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1120,2026-11-27 00:44:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1038,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1159,2026-11-27 02:06:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1023,Tower B Tier-3 Server Room Door,Exit,Granted,Normal,Access Control System,1
+EVT-1237,2026-11-27 02:57:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1033,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1119,2026-11-27 03:05:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),SEC-002,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1187,2026-11-27 03:08:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1005,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1156,2026-11-27 03:19:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1010,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1323,2026-11-27 03:45:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1014,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1177,2026-11-27 04:03:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1034,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1028,2026-11-27 04:06:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1015,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1164,2026-11-27 04:08:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1026,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1005,2026-11-27 04:28:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1025,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1297,2026-11-27 04:34:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1006,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1374,2026-11-27 05:02:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1010,Tower C Cafeteria South Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1126,2026-11-27 06:42:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1028,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1201,2026-11-27 07:17:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1023,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1123,2026-11-27 07:40:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9002,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1125,2026-11-27 08:11:50,Infosys Tower B,Floor 1,Conference Hall Alpha,CONT-8002,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1334,2026-11-27 08:27:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1008,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1281,2026-11-27 08:32:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1029,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1234,2026-11-27 08:37:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),SEC-001,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1047,2026-11-27 09:26:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8001,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1117,2026-11-27 10:03:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1010,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1033,2026-11-27 10:48:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1013,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1162,2026-11-27 10:49:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1019,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1152,2026-11-27 12:33:50,Infosys Tower A,Basement,Basement Parking Level P1,SEC-002,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1178,2026-11-27 12:43:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8003,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1212,2026-11-27 12:50:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1036,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1153,2026-11-27 13:33:50,Infosys Tower C,Ground Floor,Central Cafeteria,SEC-003,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1198,2026-11-27 13:33:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1021,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1004,2026-11-27 13:41:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1021,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1082,2026-11-27 13:58:50,Infosys Tower B,Floor 1,Conference Hall Alpha,SEC-004,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1089,2026-11-27 14:36:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1003,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1348,2026-11-27 14:46:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8007,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1118,2026-11-27 15:28:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1038,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1045,2026-11-27 16:10:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1019,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1264,2026-11-27 16:13:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8006,Tower C Cafeteria South Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1136,2026-11-27 16:14:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1009,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1043,2026-11-27 16:37:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8009,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1255,2026-11-27 16:53:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1012,Tower C Cafeteria North Gate,Exit,Denied,Normal,Access Control System,1
+EVT-1052,2026-11-27 17:10:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),CONT-8002,Tower B Tier-3 Server Room Door,Exit,Granted,Normal,Access Control System,1
+EVT-1233,2026-11-27 17:38:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1001,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1073,2026-11-27 17:58:50,Infosys Tower C,Floor 2,Executive Meeting Suite,CONT-8003,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1285,2026-11-27 17:58:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1029,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1148,2026-11-27 18:31:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1026,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1090,2026-11-27 18:45:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1029,Tower B Tier-3 Server Room Door,Exit,Granted,Normal,Access Control System,1
+EVT-1113,2026-11-27 18:58:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1025,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1327,2026-11-27 18:58:50,Infosys Tower C,Floor 2,Executive Meeting Suite,CONT-8002,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1001,2026-11-27 19:02:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1029,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1296,2026-11-27 19:06:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,VIS-9005,Tower A Main Turnstile Bank 2,Exit,Granted,Normal,Access Control System,1
+EVT-1301,2026-11-27 19:19:50,Infosys Tower C,Floor 2,Executive Meeting Suite,CONT-8008,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1300,2026-11-27 19:44:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1003,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1209,2026-11-27 19:58:50,Infosys Tower A,Floor 1,Office Area A (Workstations),CONT-8006,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1116,2026-11-27 20:02:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1029,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1111,2026-11-27 21:12:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1012,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1027,2026-11-27 21:20:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1032,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1093,2026-11-27 21:33:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1023,Tower A Floor 2 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1332,2026-11-27 21:36:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1038,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1141,2026-11-27 22:01:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1022,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1184,2026-11-27 22:41:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1028,Tower A Floor 1 Access Door,Entry,Denied,Normal,Access Control System,1
+EVT-1034,2026-11-27 23:18:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1008,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1012,2026-11-27 23:47:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1006,Tower A Main Turnstile Bank 2,Exit,Granted,Normal,Access Control System,1
+EVT-1314,2026-11-27 23:53:50,Infosys Tower C,Ground Floor,Central Cafeteria,VIS-9001,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1282,2026-11-27 23:56:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1033,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1127,2026-11-28 00:08:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1033,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1265,2026-11-28 00:49:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1009,Tower A Floor 2 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1015,2026-11-28 01:01:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,VIS-9005,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1175,2026-11-28 01:13:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1025,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1104,2026-11-28 01:40:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8006,Tower A Main Turnstile Bank 2,Entry,Denied,Normal,Access Control System,1
+EVT-1026,2026-11-28 02:33:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1013,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1385,2026-11-28 02:45:10,Infosys Tower C,Floor 2,Executive Meeting Suite,CONT-8024,Tower C Exec Suite Door,Entry,Denied,Normal,Access Control System,1
+EVT-1240,2026-11-28 03:28:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),CONT-8008,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1215,2026-11-28 03:35:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1025,Tower A Main Turnstile Bank 2,Exit,Granted,Normal,Access Control System,1
+EVT-1087,2026-11-28 03:57:50,Infosys Tower A,Basement,Basement Parking Level P1,CONT-8009,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1006,2026-11-28 04:41:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1016,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1294,2026-11-28 05:10:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1004,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1016,2026-11-28 05:48:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8008,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1267,2026-11-28 06:42:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-002,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1270,2026-11-28 06:54:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1016,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1063,2026-11-28 07:08:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1004,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1236,2026-11-28 07:50:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1032,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1291,2026-11-28 08:08:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1004,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1322,2026-11-28 08:25:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1001,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1072,2026-11-28 08:48:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),CONT-8004,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1024,2026-11-28 09:02:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1001,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1173,2026-11-28 09:44:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1037,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1023,2026-11-28 09:46:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1001,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1048,2026-11-28 09:47:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1025,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1039,2026-11-28 09:56:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1001,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1064,2026-11-28 10:40:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1028,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1372,2026-11-28 10:51:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1035,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1103,2026-11-28 12:18:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1007,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1085,2026-11-28 12:20:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1009,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1003,2026-11-28 12:34:50,Infosys Tower A,Basement,Basement Parking Level P1,VIS-9001,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1057,2026-11-28 13:04:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1033,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1021,2026-11-28 13:44:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1012,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1286,2026-11-28 14:28:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9005,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1353,2026-11-28 14:34:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1011,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1283,2026-11-28 15:34:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8003,Tower A Emergency Exit E-2,Entry,Denied,Normal,Access Control System,1
+EVT-1239,2026-11-28 15:51:50,Infosys Tower A,Basement,Basement Parking Level P1,VIS-9005,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1150,2026-11-28 16:52:50,Infosys Tower C,Ground Floor,Central Cafeteria,VIS-9005,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1225,2026-11-28 17:21:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1017,Tower C Cafeteria South Gate,Entry,Denied,Normal,Access Control System,1
+EVT-1132,2026-11-28 18:14:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1011,Tower B Tier-3 Server Room Door,Exit,Granted,Normal,Access Control System,1
+EVT-1245,2026-11-28 18:57:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8008,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1074,2026-11-28 19:08:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9006,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1169,2026-11-28 19:09:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1028,Tower C Cafeteria North Gate,Exit,Granted,Normal,Access Control System,1
+EVT-1388,2026-11-28 19:42:50,Infosys Tower A,Basement,Basement Parking Level P1,CONT-8002,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Door Held Open,Door Contact Timer (>90s),1
+EVT-1061,2026-11-28 19:46:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1008,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1336,2026-11-28 20:14:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8007,Tower C Cafeteria South Gate,Entry,Denied,Normal,Access Control System,1
+EVT-1009,2026-11-28 20:24:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1014,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1050,2026-11-28 20:47:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),SEC-004,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1290,2026-11-28 22:08:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),CONT-8007,Tower A Floor 2 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1360,2026-11-28 22:58:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1029,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1324,2026-11-28 23:06:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,SEC-004,Tower A Emergency Exit E-2,Entry,Denied,Normal,Access Control System,1
+EVT-1042,2026-11-28 23:10:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1024,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1102,2026-11-28 23:19:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1026,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1253,2026-11-28 23:48:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1006,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1361,2026-11-29 01:26:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),SEC-001,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1325,2026-11-29 01:30:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1006,Tower A Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1346,2026-11-29 01:59:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1033,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1076,2026-11-29 02:35:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1023,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1305,2026-11-29 02:47:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1015,Tower C Power Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1303,2026-11-29 02:51:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1009,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1231,2026-11-29 02:53:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,SEC-003,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1381,2026-11-29 03:33:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1042,Tower B Tier-3 Server Room Door,Entry,Denied,Normal,Access Control System,1
+EVT-1382,2026-11-29 03:35:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1042,Tower B Tier-3 Server Room Door,Entry,Denied,Normal,Access Control System,1
+EVT-1383,2026-11-29 03:37:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1042,Tower B Tier-3 Server Room Door,Entry,Denied,Normal,Access Control System,1
+EVT-1384,2026-11-29 03:39:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),USER-1042,Tower B Tier-3 Server Room Door,Entry,Denied,Normal,Access Control System,1
+EVT-1261,2026-11-29 05:20:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1039,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1134,2026-11-29 05:29:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),USER-1036,Tower C Power Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1320,2026-11-29 07:09:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1029,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1130,2026-11-29 07:14:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1020,Tower A Emergency Exit E-2,Exit,Granted,Normal,Access Control System,1
+EVT-1308,2026-11-29 08:28:50,Infosys Tower C,Floor 2,Executive Meeting Suite,SEC-003,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1363,2026-11-29 09:31:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1024,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1351,2026-11-29 10:23:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),SEC-002,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1365,2026-11-29 10:25:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1006,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1326,2026-11-29 10:37:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1029,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1293,2026-11-29 10:47:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1011,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1013,2026-11-29 11:24:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1026,Tower A Main Turnstile Bank 2,Entry,Granted,Normal,Access Control System,1
+EVT-1386,2026-11-29 11:37:50,Infosys Tower C,Floor 4,Power Substation & Electrical Switchgear (Restricted),VIS-9003,Tower C Power Substation Door,Entry,Denied,Normal,Access Control System,1
+EVT-1058,2026-11-29 11:51:50,Infosys Tower B,Floor 1,Conference Hall Alpha,USER-1007,Tower B Conference Alpha Entrance,Entry,Granted,Normal,Access Control System,1
+EVT-1316,2026-11-29 12:11:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1002,Tower B Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1304,2026-11-29 12:24:50,Infosys Tower A,Floor 2,Office Area B (Collaborative),USER-1011,Tower A Floor 2 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1196,2026-11-29 12:34:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8001,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1344,2026-11-29 12:40:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1012,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1299,2026-11-29 13:00:50,Infosys Tower C,Ground Floor,Central Cafeteria,CONT-8003,Tower C Cafeteria South Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1030,2026-11-29 13:01:50,Infosys Tower B,Floor 3,Tier-3 Server Room (Restricted),VIS-9001,Tower B Tier-3 Server Room Door,Entry,Granted,Normal,Access Control System,1
+EVT-1176,2026-11-29 13:07:50,Infosys Tower C,Ground Floor,Central Cafeteria,USER-1003,Tower C Cafeteria North Gate,Entry,Granted,Normal,Access Control System,1
+EVT-1095,2026-11-29 13:35:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,VIS-9004,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1144,2026-11-29 14:12:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1003,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1387,2026-11-29 14:12:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,UNAUTHORIZED_ALARM,Tower A Emergency Exit E-2,Exit,Denied,Forced Open,Door Sensor / Contact Alarm,1
+EVT-1317,2026-11-29 14:34:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,CONT-8002,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1307,2026-11-29 14:55:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1028,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1029,2026-11-29 15:06:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1022,Tower A Emergency Exit E-2,Entry,Granted,Normal,Access Control System,1
+EVT-1230,2026-11-29 15:08:50,Infosys Tower B,Floor 1,Conference Hall Alpha,SEC-001,Tower B Conference Alpha Entrance,Exit,Granted,Normal,Access Control System,1
+EVT-1041,2026-11-29 15:17:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,USER-1004,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
+EVT-1165,2026-11-29 15:37:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1027,Tower C Exec Suite Door,Exit,Granted,Normal,Access Control System,1
+EVT-1263,2026-11-29 16:09:50,Infosys Tower A,Floor 1,Office Area A (Workstations),CONT-8008,Tower A Floor 1 Access Door,Exit,Granted,Normal,Access Control System,1
+EVT-1284,2026-11-29 16:28:50,Infosys Tower C,Floor 2,Executive Meeting Suite,USER-1018,Tower C Exec Suite Door,Entry,Granted,Normal,Access Control System,1
+EVT-1188,2026-11-29 16:34:50,Infosys Tower A,Floor 1,Office Area A (Workstations),USER-1033,Tower A Floor 1 Access Door,Entry,Granted,Normal,Access Control System,1
+EVT-1140,2026-11-29 16:48:50,Infosys Tower A,Basement,Basement Parking Level P1,USER-1001,Tower A Basement Loading Bay & Substation Door,Entry,Granted,Normal,Access Control System,1
+EVT-1333,2026-11-29 17:19:50,Infosys Tower A,Ground Floor,Main Welcome Lobby,USER-1025,Tower A Main Turnstile Bank 1,Entry,Granted,Normal,Access Control System,1
+EVT-1121,2026-11-29 17:20:50,Infosys Tower A,Basement,Basement Parking Level P1,SEC-004,Tower A Basement Loading Bay & Substation Door,Exit,Granted,Normal,Access Control System,1
+EVT-1200,2026-11-29 17:27:50,Infosys Tower B,Ground Floor,Main Welcome Lobby,CONT-8001,Tower B Main Turnstile Bank 1,Exit,Granted,Normal,Access Control System,1
